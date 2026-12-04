@@ -36,6 +36,7 @@ Structured Programming Language (SPL) Lab programs for the Department of Compute
 | 2026-11-17 | 19 | [Reverse Digits and Sum of Digits](2026-11-17/19-Reverse-Digits-And-Sum-Of-Digits) | - | ✅ | ⬜ | ⬜ |
 | 2026-11-17 | 20 | [GCD Using Euclidean Algorithm](2026-11-17/20-GCD-Using-Euclidean-Algorithm) | Euclidean | ✅ | ⬜ | ⬜ |
 | 2026-12-01 | 21 | [Sum of Inverse Square Series](2026-12-01/21-Sum-of-Inverse-Square-Series) | - | ✅ | ⬜ | ⬜ | 
+| 2026-12-01 | 22 | [String Handling](2026-12-01/22-String-Handling) | Advance<br>Simple | ✅ | ⬜ | ⬜ | 
 
 ## Extra Programs (Not Yet Done in the Lab)
 
