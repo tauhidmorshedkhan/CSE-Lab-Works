@@ -39,7 +39,9 @@ Structured Programming Language (SPL) Lab programs for the Department of Compute
 | 2026-12-01 | 22 | [String Handling Functions](2026-12-01/22-String-Handling) | Advance<br>Simple | ✅ | ⬜ | ⬜ | 
 | 2026-12-01 | 23 | [Palindrome Check](2026-12-01/23-Palindrome-Check) | - | ✅ | ⬜ | ⬜ | 
 | 2026-12-01 | 24 | [Swap Two Numbers Using Pointers](2026-12-01/24-Swap-using-Pointers) | - | ✅ | ⬜ | ⬜ | 
-| 2026-12-01 | 23 | [Matrix Addition](2026-12-01/25-Matrix-Addition) | - | ✅ | ⬜ | ⬜ | 
+| 2026-12-01 | 25 | [Matrix Addition](2026-12-01/25-Matrix-Addition) | - | ✅ | ⬜ | ⬜ | 
+| 2026-12-06 | 26 | [File Write and Read (Characters)](2026-12-06/26-File-Write-And-Read-Characters) | - | ✅ | ⬜ | ⬜ |
+| 2026-12-06 | 27 | [Student Merit List Using Structures](2026-12-06/27-Student-Merit-List) | - | ✅ | ⬜ | ⬜ |
 
 ## Extra Programs (Not Yet Done in the Lab)
 
