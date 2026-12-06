@@ -38,7 +38,7 @@ Structured Programming Language (SPL) Lab programs for the Department of Compute
 | 2026-12-01 | 21 | [Sum of the Inverse Square Series](2026-12-01/21-Sum-of-the-Inverse-Square-Series) | - | ✅ | ⬜ | ⬜ | 
 | 2026-12-01 | 22 | [String Handling Functions](2026-12-01/22-String-Handling) | Advance<br>Simple | ✅ | ⬜ | ⬜ | 
 | 2026-12-01 | 23 | [Palindrome Check](2026-12-01/23-Palindrome-Check) | - | ✅ | ⬜ | ⬜ | 
-| 2026-12-01 | 24 | [Swap using Pointers](2026-12-01/24-Swap-using-Pointers) | - | ✅ | ⬜ | ⬜ | 
+| 2026-12-01 | 24 | [Swap Two Numbers Using Pointers](2026-12-01/24-Swap-using-Pointers) | - | ✅ | ⬜ | ⬜ | 
 | 2026-12-01 | 23 | [Matrix Addition](2026-12-01/25-Matrix-Addition) | - | ✅ | ⬜ | ⬜ | 
 
 ## Extra Programs (Not Yet Done in the Lab)
