@@ -47,8 +47,8 @@ Structured Programming Language (SPL) Lab programs for the Department of Compute
 
 | # | Program | Method | C | C++ | Python |
 |---|---------|--------|---|-----|--------|
-| 01 | [Largest of Three Numbers](Other/01-Find-Largest-Among-Three-Numbers) | Multiple printf<br>Single printf | ✅ | ⬜ | ⬜ |
-| 02 | [Leap Year Check](Other/02-Leap-Year-Check) | - | ✅ | ⬜ | ⬜ |
+| 01 | Largest of Three Numbers | Multiple printf<br>Single printf | ✅ | ⬜ | ⬜ |
+| 02 | Leap Year Check | - | ✅ | ⬜ | ⬜ |
 
 ## How to Compile (C)
 
