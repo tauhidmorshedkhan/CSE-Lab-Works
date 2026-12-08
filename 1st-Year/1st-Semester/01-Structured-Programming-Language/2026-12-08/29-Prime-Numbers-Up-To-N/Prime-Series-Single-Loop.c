@@ -23,5 +23,6 @@ int main() {
         i++;
         j = 1;
     }
+    printf("\n");
     return 0;
 }
