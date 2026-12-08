@@ -85,7 +85,7 @@ Enter a positive integer: -5
 There are no prime numbers up to -5.
 ```
 
-&emsp;&emsp;Note: every prime is followed by a space. The list ends without a newline, so the terminal prompt appears right after the last space.<br>
+&emsp;&emsp;Note: every prime is followed by a space.<br>
 
 ## How to Compile and Run
 ```bash
