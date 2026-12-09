@@ -39,6 +39,7 @@
 &emsp;&emsp;**`&&` (logical AND)** (Program 11).<br>
 &emsp;&emsp;**`return 0;` for a valid "no result" answer when `n<2`** (Program 28).<br>
 &emsp;&emsp;**Loop-scoped counters `for (int i=2; ...)`** (Programs 09, 12 and 14).<br>
+&emsp;&emsp;**`printf("\n");` after a printing loop, to end the output line** (Programs 16 and 25).<br>
 
 ## Two Versions Compared
 
@@ -85,7 +86,7 @@ Enter a positive integer: -5
 There are no prime numbers up to -5.
 ```
 
-&emsp;&emsp;Note: every prime is followed by a space.<br>
+&emsp;&emsp;Note: every prime is followed by a space, so each list ends with one space. A newline is printed after the list, so the terminal prompt appears on the next line.<br>
 
 ## How to Compile and Run
 ```bash
