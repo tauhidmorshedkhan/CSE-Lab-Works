@@ -43,7 +43,7 @@ Structured Programming Language (SPL) Lab programs for the Department of Compute
 | 2026-12-06 | 26 | [File Write and Read (Characters)](2026-12-06/26-File-Write-And-Read-Characters) | - | ✅ | ⬜ | ⬜ |
 | 2026-12-06 | 27 | [Student Merit List Using Structures](2026-12-06/27-Student-Merit-List) | - | ✅ | ⬜ | ⬜ |
 | 2026-12-08 | 28 | [Prime Number Check](2026-12-08/28-Prime-Number-Check) | - | ✅ | ⬜ | ⬜ |
-| 2026-12-08 | 29 | [Prime Numbers Up to n](2026-12-08/29-Prime-Series) | Nested loop<Br>Single loop | ✅ | ⬜ | ⬜ |
+| 2026-12-08 | 29 | [Prime Numbers Up to n](2026-12-08/29-Prime-Numbers-Up-To-N) | Nested loop<Br>Single loop | ✅ | ⬜ | ⬜ |
 | 2026-12-08 | 30 | [Armstrong Number Check](2026-12-08/30-Armstrong-Number) | - | ✅ | ⬜ | ⬜ |
 
 
