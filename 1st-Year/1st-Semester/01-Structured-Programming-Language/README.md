@@ -51,8 +51,10 @@ Structured Programming Language (SPL) Lab programs for the Department of Compute
 
 | # | Program | Method | C | C++ | Python |
 |---|---------|--------|---|-----|--------|
-| 01 | Largest of Three Numbers | Multiple printf<br>Single printf | ✅ | ⬜ | ⬜ |
-| 02 | Leap Year Check | - | ✅ | ⬜ | ⬜ |
+| 01 | [Area and Perimeter of a Triangle](Other/01-Area-and-Perimeter-of-the-Triangle) | - | ✅ | ⬜ | ⬜ |
+| 02 | [Check Positive, Negative or Zero](Other/02-Check-Positive-or-Negative) | - | ✅ | ⬜ | ⬜ |
+| 03 | [Largest of Three Numbers](Other/04-Find-Largest-Among-Three-Numbers) | Multiple printf<br>Single printf | ✅ | ⬜ | ⬜ |
+| 04 | [Leap Year Check](Other/03-Leap-Year-Check) | - | ✅ | ⬜ | ⬜ |
 
 ## How to Compile (C)
 
